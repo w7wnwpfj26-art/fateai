@@ -4,7 +4,15 @@
   "description": "天命 AI - 智能占卜与命理预测",
   "private": false,
   "license": "MIT",
-  "keywords": ["占卜", "命理", "AI", "六爻", "塔罗", "八字", "Next.js"],
+  "keywords": [
+    "占卜",
+    "命理",
+    "AI",
+    "六爻",
+    "塔罗",
+    "八字",
+    "Next.js"
+  ],
   "scripts": {
     "dev": "next dev",
     "dev:lan": "next dev -p 8800 -H 0.0.0.0",
@@ -20,6 +28,8 @@
     "@radix-ui/react-switch": "^1.2.6",
     "@radix-ui/react-tabs": "^1.1.13",
     "@supabase/supabase-js": "^2.95.3",
+    "@tanstack/react-query": "^5.90.21",
+    "@tanstack/react-query-devtools": "^5.91.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.34.0",
@@ -32,7 +42,8 @@
     "react-markdown": "^10.1.0",
     "recharts": "^3.7.0",
     "sonner": "^2.0.7",
-    "tailwind-merge": "^3.4.0"
+    "tailwind-merge": "^3.4.0",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

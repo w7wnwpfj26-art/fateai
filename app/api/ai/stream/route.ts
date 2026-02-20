@@ -12,6 +12,9 @@ import {
   LIFEBOOK_SYSTEM_PROMPT,
 } from "@/lib/ai/prompts/liuyao"
 
+// 启用 Edge Runtime 加速 AI 流式响应
+export const runtime = "edge"
+
 const SYSTEM_PROMPTS: Record<string, string> = {
   liuyao: LIUYAO_SYSTEM_PROMPT,
   dream: DREAM_SYSTEM_PROMPT,
