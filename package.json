@@ -1,17 +1,20 @@
 {
-  "name": "tianming-ai",
-  "version": "0.1.0",
-  "description": "天命 AI - 智能占卜与命理预测",
+  "name": "fateai",
+  "version": "1.0.0",
+  "description": "FateAI - Where Ancient Wisdom Meets AI | AI-powered divination platform with Tarot, I Ching, Bazi, Qimen & Dream interpretation",
   "private": false,
   "license": "MIT",
   "keywords": [
-    "占卜",
-    "命理",
+    "fateai",
+    "divination",
+    "tarot",
+    "i-ching",
+    "bazi",
+    "fortune-telling",
+    "astrology",
     "AI",
-    "六爻",
-    "塔罗",
-    "八字",
-    "Next.js"
+    "Next.js",
+    "open-source"
   ],
   "scripts": {
     "dev": "next dev",

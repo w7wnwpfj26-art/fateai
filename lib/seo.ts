@@ -5,22 +5,22 @@
 import { Metadata } from "next"
 
 export const siteConfig = {
-  name: "天命 AI",
-  title: "天命 AI - 智能占卜与命理预测",
+  name: "FateAI",
+  title: "FateAI - Where Ancient Wisdom Meets AI",
   description:
-    "融合传统命理智慧与现代AI技术,提供六爻、塔罗、八字、奇门遁甲、解梦、关系合盘等多维度AI解读服务",
-  url: process.env.NEXT_PUBLIC_APP_URL || "https://tianming-ai.com",
+    "AI-powered divination platform combining ancient Eastern wisdom with modern AI. Features Tarot, I Ching, Bazi, Qimen Dunjia, and Dream interpretation.",
+  url: process.env.NEXT_PUBLIC_APP_URL || "https://fateai.dev",
   keywords: [
-    "AI占卜",
-    "六爻",
-    "塔罗牌",
-    "八字命理",
-    "奇门遁甲",
-    "周公解梦",
-    "关系合盘",
-    "命理预测",
-    "人工智能",
-    "玄学",
+    "FateAI",
+    "AI divination",
+    "Tarot",
+    "I Ching",
+    "Bazi",
+    "fortune telling",
+    "astrology",
+    "Qimen Dunjia",
+    "dream interpretation",
+    "open source",
   ],
   ogImage: "/og-image.png",
 }
